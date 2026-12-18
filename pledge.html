@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Pledge</title>
+
+  <style>
+    body {
+      background-color: #E8C9A0;
+      text-align: center;
+    }
+
+    h1 {
+      color: #FFFFFF;
+      background-color: #4A4E69;
+      font-size: 36px;
+      padding: 20px;
+    }
+
+    p {
+      color: #4A4E69;
+      font-size: 20px;
+      padding: 15px;
+      border: 2px solid #4A4E69;
+    }
+
+    a {
+      color: #4A4E69;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    button {
+      background-color: #4A4E69;
+      color: white;
+      padding: 12px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      margin: 10px;
+      cursor: pointer;
+    }
+
+    /* Dark Mode Styling */
+    .dark-mode {
+      background-color: #222831;
+      color: white;
+    }
+
+    .dark-mode h1 {
+      background-color: #393E46;
+    }
+
+    .dark-mode p {
+      color: white;
+      border-color: white;
+    }
+
+    .dark-mode a {
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navigation Links -->
+  <a href="index.html">Home</a> |
+  <a href="facts.html">Facts</a> |
+  <a href="tips.html">Tips</a> |
+  <a href="pledge.html">Pledge</a>
+
+  <h1>My Pledge</h1>
+
+  <p>I promise to tell a grown-up whenever I see a leaking tap.</p>
+  <p>I promise to close every tap tightly. I will save every drop!</p>
+
+  <!-- Theme Change Button -->
+  <button onclick="changeTheme()">
+    Switch Light / Dark Mode
+  </button>
+
+  <script>
+    // Function: Change Website Theme
+    function changeTheme() {
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+
+  <p>Made by: Maham Zehra</p>
+  
+</body>
+</html>
